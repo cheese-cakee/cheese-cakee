@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">cheese cake&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 92, Total Commits  : 1027, Total PRs: 237, Total Issues: 77, Contributed to (last year): 18</desc>
+        <desc id="descId">Total Stars Earned: 92, Total Commits  : 1023, Total PRs: 237, Total Issues: 77, Contributed to (last year): 18</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 55.919000341234415;
+        stroke-dashoffset: 55.951027546914766;
       }
     }
   
